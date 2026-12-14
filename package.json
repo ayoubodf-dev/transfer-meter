@@ -1,0 +1,19 @@
+{
+  "name": "@ayoubodf-dev/transfer-meter",
+  "version": "1.0.0",
+  "description": "Retry-aware transfer rates, progress and ETA for Node.js and browsers.",
+  "license": "MIT",
+  "repository": "github:ayoubodf-dev/transfer-meter",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "default": "./index.js"
+  },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/retry.js"
+  }
+}
